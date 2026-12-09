@@ -127,3 +127,18 @@ node_modules/
 
 # scratch folder of local audit scripts (never committed)
 _tmp_audit/
+
+# RX 7600 Qwen4 local build, weights, and benchmark scratch
+dist/
+build/
+.rocm-win/
+_ref/
+work-qwen4/*.json
+!work-qwen4/run-qwen4.json
+work-qwen4/mtp-rt-blk40/
+work-qwen4/pack-trunk40/
+*.zip
+*.gguf
+*.bin
+*.log
+gfx1102-hipblaslt-*.txt
